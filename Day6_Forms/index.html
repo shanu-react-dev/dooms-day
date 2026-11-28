@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Forms in HTML</h2>
+    <form action="http://localhost:4321">
+      <label for="fullName">Enter full name</label>
+      <input
+        type="text"
+        placeholder="Enter Name"
+        id="fullName"
+        name="FullName"
+        required
+        minlength="3"
+        maxlength="20"
+        autocomplete="off"
+      />
+
+      <br /><br />
+      <label for="">Enter Password</label>
+      <input
+        type="password"
+        placeholder="Enter Password"
+        id="password"
+        name="password"
+        pattern="[A-Za-z0-9!@#$%^&]{8,20}"
+        title="Enter at least 8 characters"
+      />
+
+      <br /><br />
+      <label for="age">Enter your age:</label>
+      <input
+        type="number"
+        placeholder="Enter age"
+        id="age"
+        name="age"
+        min="0"
+        max="70"
+        required
+      />
+
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
